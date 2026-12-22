@@ -46,7 +46,7 @@ Django • Data Engineering • Machine Learning
 
 ## 🔨 What I'm building
 
-### 🌞 Sunreach *(Private)*
+### 🌞 Sunreach
 
 A collaborative platform focused on news, communities and real-time discussions.
 
